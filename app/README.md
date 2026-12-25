@@ -2,7 +2,7 @@
 
 이 폴더는 OpenDesign 원본 프로젝트를 공유 workspace에서 확인할 수 있도록 복제한 export입니다.
 
-- OpenDesign 원본: `/Users/kimhongnyeon/Library/Application Support/Open Design/namespaces/release-stable/data/projects/project-50b0`
+- OpenDesign 원본: `~/Library/Application Support/Open Design/namespaces/release-stable/data/projects/project-50b0`
 - 공유 workspace export: `/Volumes/ External Drive 256G/Dev2/codex/evolving-island/app`
 - OpenDesign Studio/Preview 원본 링크: [Studio](http://127.0.0.1:64527/projects/project-50b0/conversations/e0cc4735-f741-48b8-8c22-6abc8390772c/files/index.html), [Preview](http://127.0.0.1:64519/api/projects/project-50b0/raw/index.html)
 - 공개 배포본: [GitHub Pages](https://wbmaker2.github.io/evolving-island/)
